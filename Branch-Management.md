@@ -4,6 +4,8 @@ The secondary branch of this project is "dev". This branch should primarily have
 
 Feature branches are branches for writing new code in. They should be named after their intended feature ("sorting", "forum", "customtags"). Feature branches should branch off of dev, and should merge back into dev, ideally just once.
 
+(We may choose to use individual release branches to allow parallel release-preparation and new-feature preparation. In which case, a "release-x.x" branch is branched off dev, and eventually edited/prepared, before merging into release.)
+
 ### Merging dev into release:
 We do not care to preserve commit history in release, so we use a squash merge.
 
