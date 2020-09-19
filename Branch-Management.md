@@ -12,7 +12,7 @@ We do not care to preserve commit history in release, so we use a squash merge.
     git commit
 
 This can also be done on GitHub, with a "Squash and Merge".  
-Afterwards, at least two other people need to review and approve the code before completing the pull request. The commit message will contain all squashed commits and can be edited if needed.
+Afterwards, at least two other people need to review and approve the code before completing the pull request. The commit message will contain all squashed commits and can be edited down if needed.
 
 ### Creating new feature branches:
 GitHub makes it difficult to branch off of branches that are not the default (release). We may change the default to be dev, but for the moment, it is better to start new branches using the git bash:
@@ -26,7 +26,8 @@ We want to preserve commit history in dev, so we use a merge with the --no-ff fl
     git merge --no-ff featurebranchname
 
 On GitHub, this is the default pull request/merge commit.  
-Afterwards, if the feature is completed, we delete the branch.
+Afterwards, at least one other person should review and approve the code before completing the pull request.
+Then, if the feature is completed, we delete the branch.
 
     git branch -d featurebranchname
 
