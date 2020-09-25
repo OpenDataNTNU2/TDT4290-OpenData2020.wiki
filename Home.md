@@ -1,1 +1,1 @@
-Welcome to the TDT4290-OpenData2020 wiki!
+See [[Branch Management|Branch-Management]] for an overview of branching and commits. 
