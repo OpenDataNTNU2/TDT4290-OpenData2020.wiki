@@ -1,3 +1,4 @@
+# Branch Management
 The primary branch of this project is "release". This branch should only have its code updated by merging with dev, and should always contain a stable build. The commit history should be simplified. The plan is to push our development code to release at the end of each sprint.
 
 The secondary branch of this project is "dev". This branch should primarily have its code updated by merging with feature branches, but can be pushed to directly to fix smaller problems after merging. This branch should contain a full commit history.
